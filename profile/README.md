@@ -135,6 +135,6 @@ We welcome contributions! Here's how you can get involved:
 
 <div align="center">
 
-**Built with ❤️ for the Cloudflare Workers community**
+**Built with ❤️ for the WorkerHub**
 
 </div>
